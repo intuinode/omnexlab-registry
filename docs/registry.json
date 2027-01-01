@@ -7,7 +7,7 @@
       "name": "alameentech",
       "host": "alameentech.omnexlab.site",
       "target": "ahmadalkryan.github.io",
-      "trafficMode": "direct"
+      "trafficMode": "cloudflare"
     },
     {
       "name": "demo",
