@@ -1,8 +1,14 @@
 {
   "description": "Subdomains currently registered under omnexlab.site. A name not listed here and not reserved (see rules.json) may be available.",
   "rootDomain": "omnexlab.site",
-  "count": 2,
+  "count": 3,
   "subdomains": [
+    {
+      "name": "alameentech",
+      "host": "alameentech.omnexlab.site",
+      "target": "ahmadalkryan.github.io",
+      "trafficMode": "direct"
+    },
     {
       "name": "demo",
       "host": "demo.omnexlab.site",
